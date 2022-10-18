@@ -16,7 +16,7 @@ ESP32 Arduino controlled 160 x 160cm colour changing cube with Wi-Fi connected w
 
 ![image](https://user-images.githubusercontent.com/111562616/195977055-f66a9337-ea2c-4da3-8998-df0b72445ad3.png)
 
-WARNING: This project 
+WARNING: This project includes making connections to AC220 voltage. 
 
 # Hardware
 ## Parts List
@@ -32,7 +32,7 @@ WARNING: This project
 
 
 ## Overall design
-Extreamly tight fitting design while at the same time creating two sealed voids with cooling fan to escavate hot air past power convertors.
+Extremely tight fitting internal design while at the same time creating two sealed voids with cooling fan to escavate hot air past power convertors.
 ![image](https://user-images.githubusercontent.com/111562616/195977752-7ea9ea1d-cc07-41da-a376-249152f36fc9.png)
 
 
